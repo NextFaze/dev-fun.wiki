@@ -1,0 +1,2 @@
+- For Javadoc: https://nextfaze.github.io/dev-fun/
+- For Wiki: https://nextfaze.github.io/dev-fun/wiki/
